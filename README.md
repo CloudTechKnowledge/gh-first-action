@@ -1,2 +1,2 @@
-# first-github-action-workflow
-
+# gh-first-action
+In this repo we will learn basic github action workflow
